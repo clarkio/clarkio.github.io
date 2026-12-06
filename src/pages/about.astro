@@ -4,47 +4,56 @@ import { Image } from 'astro:assets'
 import profilePhoto from '../images/clarkio-profile-photo.avif'
 
 const skills = [
+  "AI Security",
+  "LLM Evaluation",
+  "Application Security",
+  "Software Supply Chain",
   "JavaScript/TypeScript",
   "Node.js",
-  "React & Angular",
-  "Cloud Architecture",
+  "Python",
   "DevRel",
-  "Content Creation"
+  "Video & Content Creation"
 ]
 ---
 
 <BaseLayout
   title="About Brian Clark"
-  description="Learn more about clarkio through his bio, media and talks."
+  description="Brian Clark (clarkio) is a Staff Developer Advocate at Snyk focused on AI security research and benchmarking. Bio, talks and media."
   keywords="clarkio, bio, media, talks, slides"
 >
   <div class="about-container">
     <header class="page-header">
       <h1>About Me</h1>
-      <p class="subtitle">Developer, Creator, & Educator</p>
+      <p class="subtitle">Developer Advocate, AI Security Researcher, & Creator</p>
     </header>
 
     <div class="content-grid">
       <div class="bio-section">
         <h2>The TL;DR</h2>
         <p>
-          Brian programs for a living with a focus on JavaScript. He shares a lot of it online and in his live streams on <a href="https://twitch.tv/clarkio" target="_blank">Twitch</a>.
+          Brian is a Staff Developer Advocate at <a href="https://snyk.io" target="_blank">Snyk</a>, where he leads AI research and benchmarking on the forward deployed team. He tests AI security agents and the models inside them, publishes the results, and helps developers build secure software. <a href="/work/">See his recent work</a>.
         </p>
 
         <h2>The Longer Version</h2>
         <p>
-          Brian is a developer who has been building and architecting software for all different types of purposes and applications. His initial focus was on ASP.NET, C#/.NET, SQL and WPF, but he has since shifted to technologies such as Swift, Ionic, Angular and Node.js (basically JavaScript).
+          Brian has spent 15+ years in software. He started at The Walt Disney Company, growing from associate analyst to senior technical architect over seven years and leading the security studio that designed authentication and authorization for Parks &amp; Resorts applications.
         </p>
         <p>
-          Brian is an author of <a href="https://www.pluralsight.com/authors/brian-clark" target="_blank">several courses</a> on <a href="https://www.pluralsight.com" target="_blank">Pluralsight</a> and co-authored the Angular Security Guide documentation. He has presented many talks at public and private conferences as well as at local code camps covering topics such as secure application development practices and getting started in Open Source Software.
+          He then spent four years as a Cloud Developer Advocate at Microsoft, speaking at Build and Ignite, working with the VS Code team, and growing Microsoft's Twitch presence to 10,000+ followers.
         </p>
         <p>
-          You can best get in touch with him on <a href="https://twitter.com/_clarkio" target="_blank">Twitter</a>, <a href="https://github.com/clarkio" target="_blank">GitHub</a> or at <a href="https://clarkio.com">clarkio.com</a>.
+          At Snyk since 2021, he ran livestreams and online events, including The Big Fix, which won Best DevRel Initiative at DevRelCon London 2023. He then built Snyk's YouTube program, doubling subscribers from 7,300 to 15,100, before moving into AI security research.
+        </p>
+        <p>
+          Brian co-authored Angular's official security guide and the security chapter of HTTP Archive's <a href="https://almanac.httparchive.org" target="_blank">Web Almanac</a> (2022, 2024), and is the author of <a href="https://www.pluralsight.com/authors/brian-clark" target="_blank">several courses</a> on Pluralsight.
+        </p>
+        <p>
+          You can best get in touch with him on <a href="https://www.linkedin.com/in/brianclarkdev" target="_blank">LinkedIn</a>, <a href="https://twitter.com/_clarkio" target="_blank">Twitter</a> or <a href="https://github.com/clarkio" target="_blank">GitHub</a>.
         </p>
 
-        <h2>Live Streaming</h2>
+        <h2>Videos &amp; Streaming</h2>
         <p>
-          Brian also hosts regular live coding sessions on <a href="https://twitch.tv/clarkio" target="_blank">Twitch</a>. There you’ll find him working on his various <a href="/projects">GitHub projects</a>. He also shares how he prepares for upcoming talks, tips and tricks on the latest features found in VS Code and views behind the scenes of conferences as an attendee.
+          Brian has published hundreds of <a href="https://www.youtube.com/playlist?list=PLG8WGLcszzgUlcqUl7gYWrc3fCP1g7d6r" target="_blank">videos</a> on AI coding tools, MCP and developer security. He also streams on <a href="https://twitch.tv/clarkio" target="_blank">Twitch</a>, where you'll find him working on his <a href="/projects">GitHub projects</a>.
         </p>
       </div>
 
@@ -66,6 +75,7 @@ const skills = [
           <div class="links-container">
             <h3>More Info</h3>
             <ul class="links-list">
+              <li><a href="/work">🔬 Recent Work</a></li>
               <li><a href="/media">📺 Media Appearances</a></li>
               <li><a href="/talks">🗣️ Talks & Speaking</a></li>
               <li><a href="/uses">💻 Uses (Gear)</a></li>
