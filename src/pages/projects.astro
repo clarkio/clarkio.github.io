@@ -47,7 +47,13 @@ if (!process.env.GH_ACCESS_TOKEN || process.env.GH_ACCESS_TOKEN === '') {
         query: requestBody
       })
     }).then((res) => res.json())
-    projects = response.data?.user?.pinnedItems?.edges ?? []
+    if (response.errors) {
+      console.error('GitHub API returned errors for pinned projects', response.errors)
+    }
+    // Pinned repos the token can't read come back as null nodes; skip them
+    projects = (response.data?.user?.pinnedItems?.edges ?? []).filter(
+      (edge) => edge?.node?.url
+    )
   } catch (e) {
     console.error('Failed to fetch projects', e)
   }
@@ -138,7 +144,7 @@ if (!process.env.GH_ACCESS_TOKEN || process.env.GH_ACCESS_TOKEN === '') {
               </div>
               {languages && (
                 <div class="tags">
-                  {languages.edges.map(({ node: { name } }) => (
+                  {(languages?.edges ?? []).map(({ node: { name } }) => (
                     <span>{name}</span>
                   ))}
                 </div>
