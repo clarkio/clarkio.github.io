@@ -14,9 +14,7 @@ const requestBody = `
               id
             name
             description
-            stargazers {
-              totalCount
-            }
+            stargazerCount
             url
             languages(first: 3) {
               edges {
@@ -127,7 +125,7 @@ if (!process.env.GH_ACCESS_TOKEN || process.env.GH_ACCESS_TOKEN === '') {
 
     {
       projects.map(
-        ({ node: { url, name, stargazers, description, languages } }) => (
+        ({ node: { url, name, stargazerCount, description, languages } }) => (
           <article class="project-card">
             <div class="card-content">
               <h2>
@@ -140,7 +138,7 @@ if (!process.env.GH_ACCESS_TOKEN || process.env.GH_ACCESS_TOKEN === '') {
             <div class="card-footer">
               <div class="stats">
                 <Image src={star} alt="stargazers" width={16} height={16} />
-                <span>{stargazers.totalCount}</span>
+                <span>{stargazerCount}</span>
               </div>
               {languages && (
                 <div class="tags">
