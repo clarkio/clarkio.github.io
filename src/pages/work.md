@@ -18,7 +18,7 @@ I'm a Staff Developer Advocate at [Snyk](https://snyk.io), leading AI research a
 
 ### Publications
 
-- [Web Almanac security chapter](https://almanac.httparchive.org/en/2025/security), HTTP Archive: co-author in 2022 and 2024, reviewer in 2025
+- Web Almanac security chapter, HTTP Archive: co-author in [2022](https://almanac.httparchive.org/en/2022/security), reviewer in [2024](https://almanac.httparchive.org/en/2024/security) and [2025](https://almanac.httparchive.org/en/2025/security)
 - Angular's official security guide: co-author
 - [Snyk blog](https://snyk.io/contributors/brian-clark/): supply chain attacks, npm package security and more
 
